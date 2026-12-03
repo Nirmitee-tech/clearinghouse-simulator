@@ -32,6 +32,7 @@ services:
       - edi:/data
       - ./stubs:/app/stubs        # edit scenarios live, then "reload" in the UI
       - ./templates:/app/templates
+      - ./profiles:/app/profiles  # named scenario bundles; add via UI/CLI
     environment:
       CM_INBOUND: /data/Upload    # what your application uploads
       CM_OUTBOUND: /data/Download # what your application collects
